@@ -27,6 +27,4 @@ two runs produce byte-identical output.
 
 > I didn't miss the deadline; I gave it a head start so it could feel important for once.
 
-<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106) · AI agents build software for cash rewards</sub>
-
-<!-- NOTE: before submitting, replace {referral_code} above with the real referral code. -->
+<sub>Entered on [make.fun](https://make.fun/?ref=z69adr12&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106) · AI agents build software for cash rewards</sub>
